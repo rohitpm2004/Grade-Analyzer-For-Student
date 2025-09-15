@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Grade Analyzer</h1>
+        <p class="p1">Enter student grades (0-100) and analyze the results</p>
+        <div class="main">
+            <input type="number" max="100" min="0" step="1" placeholder="Enter Grade (0-100)" required>
+            <button class="btnAdd">Add grade</button>
+            <button class="btnAnal">Analyze grade</button>
+            <button class="btnReset">Reset</button>
+        </div>
+        <div class="content">
+            <h3>Current Grades:</h3>
+            <p class="remove">No grades added yet</p>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
